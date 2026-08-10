@@ -66,15 +66,6 @@ Find code and demos on my profile: https://github.com/MayankJoshi540
 
 ---
 
-# Experience
-
-## Software Engineer — Company Name (Jan 2025 – Present)
-
-Worked on full-stack systems focused on scalable backend services, production frontends, CI/CD, AI integrations, and developer experience.
-
-Key skills: Next.js, React, Node.js, TypeScript, AWS, Docker, PostgreSQL, Prisma.
-
----
 
 # Certifications & Profiles
 
